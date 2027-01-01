@@ -102,7 +102,7 @@ Your language preference is automatically saved.
 
 ### Installation
 
-[前往 Greasy Fork 安裝](https://greasyfork.org/zh-TW/scripts/614203-youtube-fixed-volume-controls-with-arrow-keys)
+[Install from Greasy Fork](https://greasyfork.org/zh-TW/scripts/614203-youtube-fixed-volume-controls-with-arrow-keys)
 
 ### Source Code
 
