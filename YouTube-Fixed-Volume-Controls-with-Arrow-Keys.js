@@ -5,8 +5,8 @@
 // @description  固定上下鍵調整 YouTube 音量 / Fixed Up and Down Arrow Keys for YouTube Volume Control
 // @author       ChatGPT
 // @license      MIT
-// @homepageURL  https://github.com/davidegroup/youtube-fixed-volume-controls
-// @supportURL   https://github.com/davidegroup/youtube-fixed-volume-controls/issues
+// @homepageURL  https://github.com/davidegroup/YouTube-Fixed-Volume-Controls-with-Arrow-Keys
+// @supportURL   https://github.com/davidegroup/YouTube-Fixed-Volume-Controls-with-Arrow-Keys/issues
 // @match        https://www.youtube.com/*
 // @match        https://youtube.com/*
 // @match        https://m.youtube.com/*
