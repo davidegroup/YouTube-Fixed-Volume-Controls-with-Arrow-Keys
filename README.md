@@ -48,7 +48,7 @@
 
 ### 安裝
 
-[前往 Greasy Fork 安裝](YOUR_GREASY_FORK_URL)
+[前往 Greasy Fork 安裝](https://greasyfork.org/zh-TW/scripts/614203-youtube-fixed-volume-controls-with-arrow-keys)
 
 ### 原始碼
 
@@ -102,7 +102,7 @@ Your language preference is automatically saved.
 
 ### Installation
 
-[Install from Greasy Fork](YOUR_GREASY_FORK_URL)
+[前往 Greasy Fork 安裝](https://greasyfork.org/zh-TW/scripts/614203-youtube-fixed-volume-controls-with-arrow-keys)
 
 ### Source Code
 
