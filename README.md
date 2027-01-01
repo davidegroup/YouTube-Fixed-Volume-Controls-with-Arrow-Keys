@@ -52,7 +52,7 @@
 
 ### 原始碼
 
-[GitHub Repository](YOUR_GITHUB_REPOSITORY_URL)
+[GitHub Repository](https://github.com/davidegroup/YouTube-Fixed-Volume-Controls-with-Arrow-Keys)
 
 ---
 
@@ -106,7 +106,7 @@ Your language preference is automatically saved.
 
 ### Source Code
 
-[GitHub Repository](YOUR_GITHUB_REPOSITORY_URL)
+[GitHub Repository](https://github.com/davidegroup/YouTube-Fixed-Volume-Controls-with-Arrow-Keys)
 
 ---
 
