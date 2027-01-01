@@ -1,4 +1,3 @@
-
 // ==UserScript==
 // @name         YouTube Fixed Volume Controls with Arrow Keys
 // @namespace    https://github.com/davidegroup
